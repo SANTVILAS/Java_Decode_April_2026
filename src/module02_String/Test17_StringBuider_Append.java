@@ -1,6 +1,6 @@
 package module02_String;
 
-public class Tets17_StringBuider_Append {
+public class Test17_StringBuider_Append {
 
     public static void main(String[] args) {
 
