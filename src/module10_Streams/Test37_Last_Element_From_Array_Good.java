@@ -1,6 +1,0 @@
-package module10_Streams;
-
-public class Test37_Last_Element_From_Array_Good {
-
-
-}
