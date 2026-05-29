@@ -4,7 +4,7 @@ import java.util.Arrays;
 import java.util.Objects;
 import java.util.stream.Stream;
 
-public class Test01_Convert_Array_String {
+public class Test01_Convert_Array_Stream {
 
     static void main() {
 
