@@ -13,7 +13,7 @@ public class Test20_reverseString_Leetcode {
             arr[count] = c[i];
             count++;
         }
-  return arr;
+       return arr;
     }
 
     static void main() {
