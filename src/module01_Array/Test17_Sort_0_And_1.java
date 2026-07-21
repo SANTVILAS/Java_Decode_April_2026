@@ -1,5 +1,7 @@
 package module01_Array;
 
+import java.util.Arrays;
+
 public class Test17_Sort_0_And_1 {
 
     /**
@@ -121,12 +123,34 @@ public class Test17_Sort_0_And_1 {
     }
 
 
+    public static void sort0And1_Method3(int[] arr){
+    // count zero method
+        int count =0;
+
+        for(int i=0;i<arr.length;i++){
+            if(arr[i]!=0){
+                arr[count]=arr[i];
+                count++;
+            }
+
+
+        }
+
+        while(count<arr.length){
+           arr[count]=0;
+           count++;
+        }
+        System.out.println(Arrays.toString(arr));
+    }
+
+
     public static void main(String[] args) {
 
         int arr[] = {1,0,1,1,0,0,0,1,1,0,1,1,0,0};
      //   sort0And1_Method1(arr);
       //   sort0And1_Method2(arr);
-          sort0And1_Method3_Two_Pointer_One_Pass(arr);
+        sort0And1_Method3(arr);
+        //  sort0And1_Method3_Two_Pointer_One_Pass(arr);
 
 
         for(int i=0;i<arr.length;i++){
