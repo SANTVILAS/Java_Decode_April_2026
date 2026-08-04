@@ -20,6 +20,26 @@ public class Test02_Find_Number_Vowel {
       return count;
     }
 
+    public static int countVowel_method2(String str){
+        int count =0;
+
+
+        char[] charArray = str.toCharArray();
+        for(int i=0;i<charArray.length;i++){
+
+            char ch = charArray[i];
+
+            if(isVowel(ch)){
+                count++;
+
+            }
+        }
+
+        return count;
+    }
+
+
+
     public static boolean isVowel(char ch){
 
         if(ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u' || ch=='A' || ch=='E' || ch=='I' || ch=='O' || ch=='U'){
@@ -34,5 +54,8 @@ public class Test02_Find_Number_Vowel {
         String str=sc.nextLine();
         int ans=countVowel(str);
         System.out.println(ans);
+
+        countVowel_method2(str);
+        System.out.println(countVowel_method2(str));
     }
 }

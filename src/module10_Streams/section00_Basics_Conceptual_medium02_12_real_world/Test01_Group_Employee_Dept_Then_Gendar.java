@@ -1,4 +1,4 @@
-package module10_Streams.section00_Basics_Conceptual_medium02;
+package module10_Streams.section00_Basics_Conceptual_medium02_12_real_world;
 
 import java.util.List;
 import java.util.Map;

@@ -22,6 +22,13 @@ public class Test06_Non_Repeating_Character_HashMap_LinkedHashMap {
 
         }
 
+   /*     Map<Character,Integer> map = new LinkedHashMap<>();
+
+        for(int i = 0; i < str.length(); i++){
+            char c = str.charAt(i);
+            map.put(c, map.getOrDefault(c, 0) + 1);
+        }*/
+
         for(Map.Entry<Character,Integer> entry:map.entrySet()){
 
             if(entry.getValue()==1){
